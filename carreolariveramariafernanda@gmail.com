@@ -6,51 +6,60 @@
     <title>El Tepozán - Planta Medicinal</title>
     <style>
         body {
-            background-color: #f0f8e8;
+            background-color: #f0f8f0;
             font-family: Arial, sans-serif;
             max-width: 800px;
             margin: 0 auto;
             padding: 20px;
         }
         h1 {
-            color: #2d5f2e;
+            color: #2d5f2d;
             text-align: center;
         }
         h2 {
-            color: #4a7c4b;
+            color: #3a7d3a;
         }
-        .contenido {
+        .planta {
             background-color: white;
-            padding: 25px;
-            border-radius: 12px;
-            box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
         }
-        ul {
-            line-height: 1.8;
+        .dato {
+            font-weight: bold;
+            color: #2d5f2d;
+        }
+        .advertencia {
+            background-color: #fff9c4;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 20px;
         }
     </style>
 </head>
 <body>
 
-    <div class="contenido">
-        <h1>🌿 El Tepozán</h1>
-
-        <h2>¿Qué es?</h2>
-        <p>El tepozán (<i>Buddleja cordata</i>) es una planta endémica de México. Crece en bosques y zonas montañosas, principalmente en suelos volcánicos. Es un árbol pequeño o arbusto con flores amarillas muy características.</p>
-
-        <h2>🏥 Usos Medicinales</h2>
-        <p>Desde hace mucho tiempo se utiliza para aliviar:</p>
-        <ul>
-            <li>Dolores de estómago y problemas digestivos</li>
-            <li>Infecciones respiratorias como tos y resfriados</li>
-            <li>Heridas en la piel y pequeñas inflamaciones</li>
-            <li>Dolor de cabeza</li>
-        </ul>
-
-        <h2>📍 ¿Dónde crece?</h2>
-        <p>Se encuentra en el centro de México: Estado de México, Ciudad de México, Morelos, Hidalgo y Puebla. Crece en zonas altas y boscosas.</p>
+    <div class="planta">
+<h1>🌿 El Tepozán</h1>
+        
+        <h2>Información General</h2>
+        <p><span class="dato">Nombre científico:</span> Buddleja cordata</p>
+        <p><span class="dato">Familia:</span> Scrophulariaceae</p>
+        <p><span class="dato">Origen:</span> Nativa de México</p>
+        
+        <h2>Uso Tradicional</h2>
+        <p>Se utiliza la infusión de sus hojas para la limpieza de heridas superficiales. Tiene propiedades antisépticas y ayuda a la cicatrización.</p>
+        
+        <h2>Preparación</h2>
+        <p>1. Hierve agua limpia.<br>
+        2. Agrega unas cuantas hojas de tepozán limpias.<br>
+        3. Deja reposar 10 minutos y cuela.<br>
+        4. Deja enfriar y usa para lavar suavemente la zona afectada.</p>
+        
+        <div class="advertencia">
+            <strong>⚠️ Advertencia:</strong> Este es un uso tradicional y no sustituye la atención médica. Si los síntomas persisten, consulta a tu médico. Solo para uso externo. No ingerir.
+        </div>
     </div>
 
 </body>
 </html>
-
